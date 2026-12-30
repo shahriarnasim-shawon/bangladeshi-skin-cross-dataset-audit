@@ -1,0 +1,32 @@
+# Never commit raw clinical dataset images or contact sheets
+Preprocessed/
+Updated Images/
+Augmented/
+Contact sheet/
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.bmp
+*.tif
+*.tiff
+
+# Heavy prediction arrays, checkpoints, and archives
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.zip
+_smoke/
+
+# Python / Jupyter / OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
+venv/

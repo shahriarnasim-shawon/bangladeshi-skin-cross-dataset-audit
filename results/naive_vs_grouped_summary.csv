@@ -1,0 +1,13 @@
+dataset,backbone,protocol,seeds,n_test,test images sharing a group with training (%),accuracy,macro-F1,macro AUROC
+SkinDiseaseBD,efficientnet_b0,naive,3,390,99.7,1.000 ± 0.000,1.000 ± 0.000,1.000 ± 0.000
+SkinDiseaseBD,efficientnet_b0,grouped,3,409,0.0,0.751 ± 0.050,0.745 ± 0.050,0.871 ± 0.008
+SkinDisNet,efficientnet_b0,naive,3,490,90.1,0.814 ± 0.010,0.817 ± 0.013,0.953 ± 0.006
+SkinDisNet,efficientnet_b0,grouped,3,545,0.0,0.491 ± 0.026,0.507 ± 0.023,0.748 ± 0.026
+SkinDiseaseBD,resnet50,naive,3,390,99.7,1.000 ± 0.000,1.000 ± 0.000,1.000 ± 0.000
+SkinDiseaseBD,resnet50,grouped,3,409,0.0,0.797 ± 0.028,0.790 ± 0.033,0.927 ± 0.014
+SkinDisNet,resnet50,naive,3,490,90.1,0.818 ± 0.008,0.820 ± 0.008,0.953 ± 0.003
+SkinDisNet,resnet50,grouped,3,545,0.0,0.511 ± 0.028,0.527 ± 0.018,0.750 ± 0.024
+SkinDiseaseBD,convnext_tiny,naive,3,390,99.7,1.000 ± 0.000,1.000 ± 0.000,1.000 ± 0.000
+SkinDiseaseBD,convnext_tiny,grouped,3,409,0.0,0.728 ± 0.075,0.718 ± 0.070,0.879 ± 0.005
+SkinDisNet,convnext_tiny,naive,3,490,90.1,0.837 ± 0.007,0.841 ± 0.006,0.962 ± 0.003
+SkinDisNet,convnext_tiny,grouped,3,545,0.0,0.511 ± 0.013,0.528 ± 0.014,0.762 ± 0.007

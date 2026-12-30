@@ -1,0 +1,1613 @@
+filename,original_class,harmonized_class,group_id,group_size
+aug_0_101063.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_104558.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_107576.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_113772.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_121498.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_122507.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_124255.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_125131.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_127280.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_138306.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_142720.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_143247.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_145553.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_147485.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_148787.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_150012.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_151041.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_151433.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_151719.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_152112.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_160714.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_165168.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_173745.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_180334.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_183032.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_189481.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_200148.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_203318.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_204242.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_205830.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_213007.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_214930.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_216825.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_227320.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_229735.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_232742.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_234800.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_237766.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_238244.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_238619.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_240063.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_241048.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_242473.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_242537.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_245992.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_255035.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_259843.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_260008.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_260012.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_260286.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_260994.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_262758.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_266872.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_267175.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_269257.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_269704.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_274718.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_278168.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_279309.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_279887.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_286272.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_288708.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_292047.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_295025.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_296386.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_299014.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_299220.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_303427.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_307357.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_311402.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_316877.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_319682.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_330580.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_332297.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_333280.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_334592.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_336330.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_338734.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_340542.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_344484.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_346098.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_355452.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_357007.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_361767.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_363156.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_369591.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_380930.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_383357.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_388124.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_394892.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_396117.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_402246.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_405380.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_410963.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_415531.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_417963.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_423988.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_424548.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_424554.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_425955.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_427522.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_429114.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_434394.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_438195.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_441908.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_445532.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_447978.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_456007.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_457000.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_457958.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_458875.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_460506.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_463137.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_467116.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_467128.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_470632.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_471271.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_471748.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_477187.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_479282.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_480874.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_482523.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_485825.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_487943.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_488429.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_494963.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_494991.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_496434.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_500966.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_503562.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_515144.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_516943.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_522207.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_524528.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_524967.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_531063.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_532262.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_533941.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_551892.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_554294.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_555150.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_557437.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_557891.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_558073.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_562157.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_567262.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_568337.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_568510.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_570789.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_573507.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_575309.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_576446.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_583559.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_589175.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_589808.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_595326.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_596788.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_598529.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_599257.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_601345.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_607193.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_608545.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_610021.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_613939.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_614683.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_615722.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_620764.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_621148.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_631950.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_632801.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_632991.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_635468.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_640339.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_645153.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_645437.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_651179.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_651195.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_652793.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_653165.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_654394.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_654487.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_655569.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_656817.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_663834.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_664015.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_667467.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_669704.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_672785.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_677702.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_679535.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_679839.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_689527.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_691078.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_693143.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_693443.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_693654.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_695001.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_698232.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_698994.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_702877.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_704156.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_705088.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_706249.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_708133.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_709708.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_715371.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_722115.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_737728.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_741551.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_744881.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_747816.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_749183.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_750487.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_753742.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_755733.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_761302.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_763747.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_764809.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_766079.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_766390.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_767133.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_768920.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_769524.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_769684.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_769817.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_770717.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_774881.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_776848.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_777587.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_779882.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_780708.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_808054.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_814436.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_815136.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_819791.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_821020.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_821074.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_824308.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_827068.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_828618.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_831449.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_832849.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_833828.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_837856.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_840043.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_843002.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_845112.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_845353.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_845589.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_850532.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_853885.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_855221.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_855735.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_857147.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_862637.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_866212.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_873628.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_877530.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_885329.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_887855.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_894917.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_896419.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_898192.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_901780.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_902668.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_905280.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_906745.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_910456.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_911142.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_917392.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_920623.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_922332.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_922347.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_924578.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_924616.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_925131.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_926196.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_927694.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_930492.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_934108.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_940917.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_943891.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_954370.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_955343.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_956616.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_958620.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_959757.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_962246.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_964095.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_974701.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_0_976235.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_976686.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_976891.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_2,31
+aug_0_982154.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_3,31
+aug_0_982663.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_983520.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_984525.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_988369.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_4,31
+aug_0_989725.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_1,62
+aug_0_992797.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_6,30
+aug_0_994410.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_0,86
+aug_0_995411.jpeg,Dermatitis,Contact Dermatitis,Dermatitis_5,31
+aug_1_100445.jpeg,Eczema,Eczema,Eczema_35,6
+aug_1_105325.jpeg,Eczema,Eczema,Eczema_9,11
+aug_1_106995.jpeg,Eczema,Eczema,Eczema_33,6
+aug_1_111525.jpeg,Eczema,Eczema,Eczema_15,6
+aug_1_114387.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_115608.jpeg,Eczema,Eczema,Eczema_18,6
+aug_1_116791.jpeg,Eczema,Eczema,Eczema_28,6
+aug_1_120420.jpeg,Eczema,Eczema,Eczema_31,6
+aug_1_129558.jpeg,Eczema,Eczema,Eczema_25,6
+aug_1_139798.jpeg,Eczema,Eczema,Eczema_11,6
+aug_1_141931.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_147468.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_147718.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_154583.jpeg,Eczema,Eczema,Eczema_32,6
+aug_1_155334.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_155422.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_156540.jpeg,Eczema,Eczema,Eczema_37,6
+aug_1_164020.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_167106.jpeg,Eczema,Eczema,Eczema_22,6
+aug_1_168089.jpeg,Eczema,Eczema,Eczema_46,6
+aug_1_168131.jpeg,Eczema,Eczema,Eczema_23,6
+aug_1_169283.jpeg,Eczema,Eczema,Eczema_47,6
+aug_1_175719.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_175789.jpeg,Eczema,Eczema,Eczema_19,6
+aug_1_178132.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_179717.jpeg,Eczema,Eczema,Eczema_36,6
+aug_1_181817.jpeg,Eczema,Eczema,Eczema_23,6
+aug_1_181950.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_188427.jpeg,Eczema,Eczema,Eczema_41,6
+aug_1_189054.jpeg,Eczema,Eczema,Eczema_22,6
+aug_1_191493.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_194896.jpeg,Eczema,Eczema,Eczema_26,6
+aug_1_198342.jpeg,Eczema,Eczema,Eczema_25,6
+aug_1_201581.jpeg,Eczema,Eczema,Eczema_47,6
+aug_1_207743.jpeg,Eczema,Eczema,Eczema_9,11
+aug_1_209042.jpeg,Eczema,Eczema,Eczema_15,6
+aug_1_219574.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_223231.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_225905.jpeg,Eczema,Eczema,Eczema_45,6
+aug_1_228005.jpeg,Eczema,Eczema,Eczema_42,6
+aug_1_228359.jpeg,Eczema,Eczema,Eczema_30,6
+aug_1_230319.jpeg,Eczema,Eczema,Eczema_18,6
+aug_1_230856.jpeg,Eczema,Eczema,Eczema_43,6
+aug_1_249506.jpeg,Eczema,Eczema,Eczema_16,6
+aug_1_253838.jpeg,Eczema,Eczema,Eczema_44,6
+aug_1_255462.jpeg,Eczema,Eczema,Eczema_43,6
+aug_1_255801.jpeg,Eczema,Eczema,Eczema_30,6
+aug_1_256296.jpeg,Eczema,Eczema,Eczema_17,6
+aug_1_259226.jpeg,Eczema,Eczema,Eczema_29,6
+aug_1_264161.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_264916.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_265086.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_266295.jpeg,Eczema,Eczema,Eczema_18,6
+aug_1_267535.jpeg,Eczema,Eczema,Eczema_36,6
+aug_1_269626.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_270242.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_272306.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_273936.jpeg,Eczema,Eczema,Eczema_16,6
+aug_1_276197.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_282910.jpeg,Eczema,Eczema,Eczema_24,6
+aug_1_287871.jpeg,Eczema,Eczema,Eczema_27,6
+aug_1_291504.jpeg,Eczema,Eczema,Eczema_37,6
+aug_1_293062.jpeg,Eczema,Eczema,Eczema_26,6
+aug_1_294027.jpeg,Eczema,Eczema,Eczema_26,6
+aug_1_294777.jpeg,Eczema,Eczema,Eczema_15,6
+aug_1_297526.jpeg,Eczema,Eczema,Eczema_20,6
+aug_1_298362.jpeg,Eczema,Eczema,Eczema_37,6
+aug_1_298453.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_299420.jpeg,Eczema,Eczema,Eczema_24,6
+aug_1_300289.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_301695.jpeg,Eczema,Eczema,Eczema_48,6
+aug_1_305634.jpeg,Eczema,Eczema,Eczema_12,6
+aug_1_306899.jpeg,Eczema,Eczema,Eczema_21,6
+aug_1_308244.jpeg,Eczema,Eczema,Eczema_40,6
+aug_1_318314.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_319990.jpeg,Eczema,Eczema,Eczema_30,6
+aug_1_320026.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_322353.jpeg,Eczema,Eczema,Eczema_10,8
+aug_1_323083.jpeg,Eczema,Eczema,Eczema_46,6
+aug_1_323644.jpeg,Eczema,Eczema,Eczema_21,6
+aug_1_324074.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_328200.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_332291.jpeg,Eczema,Eczema,Eczema_42,6
+aug_1_333190.jpeg,Eczema,Eczema,Eczema_49,5
+aug_1_342802.jpeg,Eczema,Eczema,Eczema_9,11
+aug_1_347650.jpeg,Eczema,Eczema,Eczema_14,6
+aug_1_348205.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_349398.jpeg,Eczema,Eczema,Eczema_19,6
+aug_1_350981.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_353721.jpeg,Eczema,Eczema,Eczema_19,6
+aug_1_358769.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_364608.jpeg,Eczema,Eczema,Eczema_28,6
+aug_1_372234.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_373458.jpeg,Eczema,Eczema,Eczema_41,6
+aug_1_381095.jpeg,Eczema,Eczema,Eczema_47,6
+aug_1_383481.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_390479.jpeg,Eczema,Eczema,Eczema_25,6
+aug_1_393164.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_397995.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_402638.jpeg,Eczema,Eczema,Eczema_21,6
+aug_1_402829.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_411880.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_414500.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_417005.jpeg,Eczema,Eczema,Eczema_32,6
+aug_1_418157.jpeg,Eczema,Eczema,Eczema_20,6
+aug_1_421591.jpeg,Eczema,Eczema,Eczema_18,6
+aug_1_422135.jpeg,Eczema,Eczema,Eczema_29,6
+aug_1_427826.jpeg,Eczema,Eczema,Eczema_10,8
+aug_1_428307.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_428500.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_430551.jpeg,Eczema,Eczema,Eczema_17,6
+aug_1_431287.jpeg,Eczema,Eczema,Eczema_20,6
+aug_1_437413.jpeg,Eczema,Eczema,Eczema_23,6
+aug_1_444806.jpeg,Eczema,Eczema,Eczema_49,5
+aug_1_444898.jpeg,Eczema,Eczema,Eczema_19,6
+aug_1_444948.jpeg,Eczema,Eczema,Eczema_46,6
+aug_1_448004.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_448941.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_448978.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_454951.jpeg,Eczema,Eczema,Eczema_10,8
+aug_1_456840.jpeg,Eczema,Eczema,Eczema_16,6
+aug_1_458968.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_459997.jpeg,Eczema,Eczema,Eczema_9,11
+aug_1_464677.jpeg,Eczema,Eczema,Eczema_34,6
+aug_1_465510.jpeg,Eczema,Eczema,Eczema_11,6
+aug_1_465661.jpeg,Eczema,Eczema,Eczema_43,6
+aug_1_467664.jpeg,Eczema,Eczema,Eczema_22,6
+aug_1_468439.jpeg,Eczema,Eczema,Eczema_27,6
+aug_1_469532.jpeg,Eczema,Eczema,Eczema_21,6
+aug_1_473104.jpeg,Eczema,Eczema,Eczema_9,11
+aug_1_474010.jpeg,Eczema,Eczema,Eczema_41,6
+aug_1_477310.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_479713.jpeg,Eczema,Eczema,Eczema_31,6
+aug_1_482721.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_483893.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_484013.jpeg,Eczema,Eczema,Eczema_33,6
+aug_1_484752.jpeg,Eczema,Eczema,Eczema_14,6
+aug_1_485584.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_485969.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_488596.jpeg,Eczema,Eczema,Eczema_17,6
+aug_1_488931.jpeg,Eczema,Eczema,Eczema_25,6
+aug_1_497030.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_499392.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_499674.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_505140.jpeg,Eczema,Eczema,Eczema_45,6
+aug_1_505321.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_506536.jpeg,Eczema,Eczema,Eczema_22,6
+aug_1_506886.jpeg,Eczema,Eczema,Eczema_49,5
+aug_1_507704.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_508166.jpeg,Eczema,Eczema,Eczema_11,6
+aug_1_515733.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_516066.jpeg,Eczema,Eczema,Eczema_45,6
+aug_1_516701.jpeg,Eczema,Eczema,Eczema_27,6
+aug_1_517476.jpeg,Eczema,Eczema,Eczema_42,6
+aug_1_518525.jpeg,Eczema,Eczema,Eczema_9,11
+aug_1_519769.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_524101.jpeg,Eczema,Eczema,Eczema_35,6
+aug_1_526687.jpeg,Eczema,Eczema,Eczema_38,6
+aug_1_528527.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_530022.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_530346.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_530383.jpeg,Eczema,Eczema,Eczema_15,6
+aug_1_531565.jpeg,Eczema,Eczema,Eczema_38,6
+aug_1_532841.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_540721.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_558495.jpeg,Eczema,Eczema,Eczema_29,6
+aug_1_559159.jpeg,Eczema,Eczema,Eczema_33,6
+aug_1_559271.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_566498.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_567245.jpeg,Eczema,Eczema,Eczema_13,6
+aug_1_574269.jpeg,Eczema,Eczema,Eczema_33,6
+aug_1_578813.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_579323.jpeg,Eczema,Eczema,Eczema_14,6
+aug_1_579867.jpeg,Eczema,Eczema,Eczema_17,6
+aug_1_580825.jpeg,Eczema,Eczema,Eczema_12,6
+aug_1_585229.jpeg,Eczema,Eczema,Eczema_10,8
+aug_1_587277.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_587679.jpeg,Eczema,Eczema,Eczema_19,6
+aug_1_590011.jpeg,Eczema,Eczema,Eczema_24,6
+aug_1_591154.jpeg,Eczema,Eczema,Eczema_11,6
+aug_1_593149.jpeg,Eczema,Eczema,Eczema_48,6
+aug_1_597609.jpeg,Eczema,Eczema,Eczema_49,5
+aug_1_597717.jpeg,Eczema,Eczema,Eczema_48,6
+aug_1_598901.jpeg,Eczema,Eczema,Eczema_24,6
+aug_1_599342.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_602319.jpeg,Eczema,Eczema,Eczema_36,6
+aug_1_603113.jpeg,Eczema,Eczema,Eczema_31,6
+aug_1_604524.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_606969.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_608052.jpeg,Eczema,Eczema,Eczema_31,6
+aug_1_608342.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_609234.jpeg,Eczema,Eczema,Eczema_32,6
+aug_1_611526.jpeg,Eczema,Eczema,Eczema_50,3
+aug_1_614608.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_616184.jpeg,Eczema,Eczema,Eczema_32,6
+aug_1_616337.jpeg,Eczema,Eczema,Eczema_38,6
+aug_1_619597.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_628338.jpeg,Eczema,Eczema,Eczema_21,6
+aug_1_628612.jpeg,Eczema,Eczema,Eczema_17,6
+aug_1_630136.jpeg,Eczema,Eczema,Eczema_37,6
+aug_1_630221.jpeg,Eczema,Eczema,Eczema_44,6
+aug_1_630273.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_630547.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_633440.jpeg,Eczema,Eczema,Eczema_20,6
+aug_1_637797.jpeg,Eczema,Eczema,Eczema_28,6
+aug_1_642804.jpeg,Eczema,Eczema,Eczema_39,6
+aug_1_644278.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_644942.jpeg,Eczema,Eczema,Eczema_35,6
+aug_1_647768.jpeg,Eczema,Eczema,Eczema_46,6
+aug_1_650551.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_656105.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_665458.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_666587.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_668584.jpeg,Eczema,Eczema,Eczema_13,6
+aug_1_670164.jpeg,Eczema,Eczema,Eczema_16,6
+aug_1_670886.jpeg,Eczema,Eczema,Eczema_11,6
+aug_1_671388.jpeg,Eczema,Eczema,Eczema_26,6
+aug_1_673827.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_687948.jpeg,Eczema,Eczema,Eczema_11,6
+aug_1_692480.jpeg,Eczema,Eczema,Eczema_30,6
+aug_1_693225.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_693904.jpeg,Eczema,Eczema,Eczema_14,6
+aug_1_695605.jpeg,Eczema,Eczema,Eczema_12,6
+aug_1_704273.jpeg,Eczema,Eczema,Eczema_15,6
+aug_1_705500.jpeg,Eczema,Eczema,Eczema_31,6
+aug_1_706223.jpeg,Eczema,Eczema,Eczema_14,6
+aug_1_707285.jpeg,Eczema,Eczema,Eczema_34,6
+aug_1_708561.jpeg,Eczema,Eczema,Eczema_9,11
+aug_1_711551.jpeg,Eczema,Eczema,Eczema_13,6
+aug_1_713384.jpeg,Eczema,Eczema,Eczema_12,6
+aug_1_713972.jpeg,Eczema,Eczema,Eczema_13,6
+aug_1_716519.jpeg,Eczema,Eczema,Eczema_33,6
+aug_1_718695.jpeg,Eczema,Eczema,Eczema_22,6
+aug_1_723285.jpeg,Eczema,Eczema,Eczema_13,6
+aug_1_729124.jpeg,Eczema,Eczema,Eczema_40,6
+aug_1_729479.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_729880.jpeg,Eczema,Eczema,Eczema_12,6
+aug_1_730024.jpeg,Eczema,Eczema,Eczema_44,6
+aug_1_732944.jpeg,Eczema,Eczema,Eczema_34,6
+aug_1_733047.jpeg,Eczema,Eczema,Eczema_13,6
+aug_1_738882.jpeg,Eczema,Eczema,Eczema_14,6
+aug_1_740411.jpeg,Eczema,Eczema,Eczema_39,6
+aug_1_742035.jpeg,Eczema,Eczema,Eczema_15,6
+aug_1_742090.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_742672.jpeg,Eczema,Eczema,Eczema_38,6
+aug_1_742777.jpeg,Eczema,Eczema,Eczema_49,5
+aug_1_745164.jpeg,Eczema,Eczema,Eczema_45,6
+aug_1_749030.jpeg,Eczema,Eczema,Eczema_32,6
+aug_1_751994.jpeg,Eczema,Eczema,Eczema_36,6
+aug_1_753832.jpeg,Eczema,Eczema,Eczema_44,6
+aug_1_757432.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_757488.jpeg,Eczema,Eczema,Eczema_30,6
+aug_1_757895.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_758698.jpeg,Eczema,Eczema,Eczema_35,6
+aug_1_759800.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_760541.jpeg,Eczema,Eczema,Eczema_16,6
+aug_1_761148.jpeg,Eczema,Eczema,Eczema_18,6
+aug_1_761577.jpeg,Eczema,Eczema,Eczema_29,6
+aug_1_761793.jpeg,Eczema,Eczema,Eczema_23,6
+aug_1_763237.jpeg,Eczema,Eczema,Eczema_48,6
+aug_1_764057.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_764336.jpeg,Eczema,Eczema,Eczema_50,3
+aug_1_764728.jpeg,Eczema,Eczema,Eczema_20,6
+aug_1_766471.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_766556.jpeg,Eczema,Eczema,Eczema_40,6
+aug_1_767932.jpeg,Eczema,Eczema,Eczema_16,6
+aug_1_771030.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_772154.jpeg,Eczema,Eczema,Eczema_17,6
+aug_1_773565.jpeg,Eczema,Eczema,Eczema_27,6
+aug_1_778793.jpeg,Eczema,Eczema,Eczema_27,6
+aug_1_781297.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_781749.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_782329.jpeg,Eczema,Eczema,Eczema_40,6
+aug_1_785243.jpeg,Eczema,Eczema,Eczema_18,6
+aug_1_785443.jpeg,Eczema,Eczema,Eczema_24,6
+aug_1_786635.jpeg,Eczema,Eczema,Eczema_23,6
+aug_1_787963.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_788414.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_792232.jpeg,Eczema,Eczema,Eczema_19,6
+aug_1_797510.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_803793.jpeg,Eczema,Eczema,Eczema_39,6
+aug_1_807780.jpeg,Eczema,Eczema,Eczema_42,6
+aug_1_813949.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_814053.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_816823.jpeg,Eczema,Eczema,Eczema_29,6
+aug_1_818740.jpeg,Eczema,Eczema,Eczema_28,6
+aug_1_824177.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_825807.jpeg,Eczema,Eczema,Eczema_39,6
+aug_1_826029.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_826540.jpeg,Eczema,Eczema,Eczema_20,6
+aug_1_828935.jpeg,Eczema,Eczema,Eczema_34,6
+aug_1_833588.jpeg,Eczema,Eczema,Eczema_21,6
+aug_1_834415.jpeg,Eczema,Eczema,Eczema_37,6
+aug_1_840372.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_841142.jpeg,Eczema,Eczema,Eczema_25,6
+aug_1_849412.jpeg,Eczema,Eczema,Eczema_44,6
+aug_1_850107.jpeg,Eczema,Eczema,Eczema_45,6
+aug_1_850215.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_852986.jpeg,Eczema,Eczema,Eczema_22,6
+aug_1_858979.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_859390.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_860621.jpeg,Eczema,Eczema,Eczema_10,8
+aug_1_861034.jpeg,Eczema,Eczema,Eczema_23,6
+aug_1_861940.jpeg,Eczema,Eczema,Eczema_9,11
+aug_1_862804.jpeg,Eczema,Eczema,Eczema_28,6
+aug_1_864692.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_865320.jpeg,Eczema,Eczema,Eczema_36,6
+aug_1_868249.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_871046.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_872148.jpeg,Eczema,Eczema,Eczema_51,1
+aug_1_872536.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_873034.jpeg,Eczema,Eczema,Eczema_26,6
+aug_1_874564.jpeg,Eczema,Eczema,Eczema_24,6
+aug_1_880620.jpeg,Eczema,Eczema,Eczema_25,6
+aug_1_882775.jpeg,Eczema,Eczema,Eczema_9,11
+aug_1_883263.jpeg,Eczema,Eczema,Eczema_26,6
+aug_1_883383.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_883584.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_884442.jpeg,Eczema,Eczema,Eczema_27,6
+aug_1_885733.jpeg,Eczema,Eczema,Eczema_47,6
+aug_1_887376.jpeg,Eczema,Eczema,Eczema_28,6
+aug_1_890454.jpeg,Eczema,Eczema,Eczema_29,6
+aug_1_891951.jpeg,Eczema,Eczema,Eczema_34,6
+aug_1_892835.jpeg,Eczema,Eczema,Eczema_47,6
+aug_1_892989.jpeg,Eczema,Eczema,Eczema_30,6
+aug_1_897298.jpeg,Eczema,Eczema,Eczema_48,6
+aug_1_897812.jpeg,Eczema,Eczema,Eczema_31,6
+aug_1_898430.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_900613.jpeg,Eczema,Eczema,Eczema_32,6
+aug_1_903571.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_907628.jpeg,Eczema,Eczema,Eczema_39,6
+aug_1_913036.jpeg,Eczema,Eczema,Eczema_33,6
+aug_1_913203.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_915928.jpeg,Eczema,Eczema,Eczema_40,6
+aug_1_916729.jpeg,Eczema,Eczema,Eczema_3,12
+aug_1_916787.jpeg,Eczema,Eczema,Eczema_43,6
+aug_1_916797.jpeg,Eczema,Eczema,Eczema_52,1
+aug_1_919169.jpeg,Eczema,Eczema,Eczema_34,6
+aug_1_920061.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_922232.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_924044.jpeg,Eczema,Eczema,Eczema_35,6
+aug_1_925681.jpeg,Eczema,Eczema,Eczema_9,11
+aug_1_926329.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_929521.jpeg,Eczema,Eczema,Eczema_10,8
+aug_1_929897.jpeg,Eczema,Eczema,Eczema_43,6
+aug_1_931321.jpeg,Eczema,Eczema,Eczema_41,6
+aug_1_932569.jpeg,Eczema,Eczema,Eczema_38,6
+aug_1_933477.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_938800.jpeg,Eczema,Eczema,Eczema_35,6
+aug_1_939081.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_942130.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_948324.jpeg,Eczema,Eczema,Eczema_36,6
+aug_1_950635.jpeg,Eczema,Eczema,Eczema_10,8
+aug_1_951314.jpeg,Eczema,Eczema,Eczema_4,12
+aug_1_951613.jpeg,Eczema,Eczema,Eczema_9,11
+aug_1_953929.jpeg,Eczema,Eczema,Eczema_37,6
+aug_1_954224.jpeg,Eczema,Eczema,Eczema_42,6
+aug_1_955524.jpeg,Eczema,Eczema,Eczema_5,12
+aug_1_956241.jpeg,Eczema,Eczema,Eczema_38,6
+aug_1_958521.jpeg,Eczema,Eczema,Eczema_12,6
+aug_1_959814.jpeg,Eczema,Eczema,Eczema_41,6
+aug_1_960085.jpeg,Eczema,Eczema,Eczema_39,6
+aug_1_960510.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_963234.jpeg,Eczema,Eczema,Eczema_6,12
+aug_1_964421.jpeg,Eczema,Eczema,Eczema_40,6
+aug_1_965966.jpeg,Eczema,Eczema,Eczema_41,6
+aug_1_970478.jpeg,Eczema,Eczema,Eczema_2,12
+aug_1_971002.jpeg,Eczema,Eczema,Eczema_46,6
+aug_1_972414.jpeg,Eczema,Eczema,Eczema_0,22
+aug_1_981828.jpeg,Eczema,Eczema,Eczema_42,6
+aug_1_982237.jpeg,Eczema,Eczema,Eczema_43,6
+aug_1_982623.jpeg,Eczema,Eczema,Eczema_44,6
+aug_1_985068.jpeg,Eczema,Eczema,Eczema_1,18
+aug_1_985122.jpeg,Eczema,Eczema,Eczema_7,12
+aug_1_987276.jpeg,Eczema,Eczema,Eczema_50,3
+aug_1_990005.jpeg,Eczema,Eczema,Eczema_10,8
+aug_1_990866.jpeg,Eczema,Eczema,Eczema_45,6
+aug_1_992774.jpeg,Eczema,Eczema,Eczema_46,6
+aug_1_995576.jpeg,Eczema,Eczema,Eczema_8,12
+aug_1_997065.jpeg,Eczema,Eczema,Eczema_47,6
+aug_1_999792.jpeg,Eczema,Eczema,Eczema_48,6
+aug_2_100189.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_101631.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_113752.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_115060.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_116951.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_117217.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_119860.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_119973.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_126935.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_130824.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_132627.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_133588.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_135438.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_142048.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_146807.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_147686.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_149402.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_154309.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_155880.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_156191.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_156254.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_160516.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_161798.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_169860.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_170023.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_175221.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_175695.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_176421.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_177116.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_178670.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_181649.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_194193.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_196336.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_199533.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_199924.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_199941.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_200241.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_201754.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_214011.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_214564.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_215865.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_218014.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_220049.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_225788.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_226137.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_230248.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_231790.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_232302.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_234402.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_235128.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_236164.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_237044.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_243725.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_244107.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_246298.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_247380.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_250058.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_251934.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_255002.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_255847.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_259945.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_260810.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_266817.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_273385.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_276718.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_278265.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_280193.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_282051.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_282693.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_284474.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_284776.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_286623.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_296445.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_302038.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_302850.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_306314.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_307094.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_318467.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_319322.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_319464.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_320940.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_321677.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_321759.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_325059.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_326727.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_327496.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_327754.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_328751.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_335143.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_339505.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_342976.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_347302.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_349613.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_354060.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_355711.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_355755.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_355924.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_359385.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_360016.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_363460.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_367348.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_368647.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_383152.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_384616.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_387401.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_388183.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_392455.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_393291.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_393642.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_396422.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_397123.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_398505.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_406222.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_406852.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_412737.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_417517.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_420981.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_428091.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_428473.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_429150.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_436261.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_441717.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_443725.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_445709.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_446996.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_448902.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_451067.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_455176.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_474643.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_475930.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_478751.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_486503.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_486887.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_487473.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_487520.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_489516.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_494496.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_497662.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_498883.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_500017.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_503383.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_503434.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_503960.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_505213.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_509597.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_509826.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_514377.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_516695.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_520153.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_526312.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_529250.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_529928.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_530941.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_534971.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_536661.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_537088.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_542326.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_544575.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_545717.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_547361.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_549973.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_560706.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_562806.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_563390.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_564509.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_566600.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_569080.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_570828.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_575055.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_580401.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_582314.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_583561.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_584902.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_586400.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_586532.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_588454.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_589055.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_594172.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_596977.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_604343.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_612183.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_613520.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_615644.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_619106.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_619156.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_623290.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_624615.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_626957.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_627947.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_637420.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_642933.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_645914.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_651347.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_655024.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_657099.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_660113.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_661011.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_661182.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_666113.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_666214.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_672758.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_673421.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_674945.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_683476.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_687412.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_689168.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_694886.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_697287.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_699950.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_702318.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_703180.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_704377.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_705493.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_705883.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_717669.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_718899.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_720712.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_734243.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_735014.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_739874.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_741384.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_741471.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_742034.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_746543.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_748140.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_749821.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_750773.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_752770.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_761541.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_761883.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_778683.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_782241.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_784548.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_784887.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_788596.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_792666.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_794793.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_795690.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_800585.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_806966.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_807725.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_813135.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_818044.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_821214.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_824849.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_828425.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_828754.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_843000.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_843046.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_843669.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_847789.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_857489.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_866663.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_867301.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_868933.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_870982.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_879398.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_880406.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_880653.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_884097.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_884595.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_887309.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_892603.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_896675.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_898005.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_900190.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_901297.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_903678.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_903792.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_904190.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_904399.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_905394.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_909673.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_911016.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_912668.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_912777.jpeg,Scabies,Scabies,Scabies_1,31
+aug_2_913994.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_921902.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_922419.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_926152.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_927178.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_930997.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_931660.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_937379.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_940409.jpeg,Scabies,Scabies,Scabies_9,27
+aug_2_942846.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_943400.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_961796.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_962521.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_965353.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_965841.jpeg,Scabies,Scabies,Scabies_2,31
+aug_2_966078.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_967184.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_967236.jpeg,Scabies,Scabies,Scabies_8,28
+aug_2_973683.jpeg,Scabies,Scabies,Scabies_0,31
+aug_2_973992.jpeg,Scabies,Scabies,Scabies_3,31
+aug_2_980800.jpeg,Scabies,Scabies,Scabies_6,30
+aug_2_986810.jpeg,Scabies,Scabies,Scabies_4,31
+aug_2_988232.jpeg,Scabies,Scabies,Scabies_5,31
+aug_2_993923.jpeg,Scabies,Scabies,Scabies_7,30
+aug_2_995795.jpeg,Scabies,Scabies,Scabies_0,31
+aug_3_102785.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_103595.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_107676.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_118478.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_21,11
+aug_3_120010.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_126327.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_127725.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_130629.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_131947.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_131950.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_136448.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_138470.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_141932.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_142040.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_150638.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_156633.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_163204.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_163232.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_167003.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_173747.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_176435.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_178461.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_184359.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_186376.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_21,11
+aug_3_187523.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_188141.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_191042.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_192308.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_197286.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_202095.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_204874.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_211994.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_218440.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_224329.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_224913.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_21,11
+aug_3_225647.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_226826.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_230777.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_230896.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_239135.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_241840.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_243751.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_245675.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_249412.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_251974.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_258624.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_271390.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_277872.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_21,11
+aug_3_281614.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_285220.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_285974.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_291576.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_303262.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_303282.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_304828.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_307835.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_308353.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_311379.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_313421.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_313427.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_318241.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_325499.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_334286.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_339851.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_340018.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_346588.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_347058.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_355032.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_359413.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_371626.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_373834.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_376555.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_381319.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_385118.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_385338.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_386625.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_388312.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_388758.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_389080.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_22,1
+aug_3_389250.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_392494.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_395204.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_399190.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_406551.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_409956.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_411008.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_412829.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_413455.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_421588.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_421839.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_422275.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_424221.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_430208.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_432678.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_432926.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_436395.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_21,11
+aug_3_440219.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_447145.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_450670.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_452212.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_460213.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_462558.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_465430.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_467030.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_467373.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_468041.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_468682.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_470179.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_479207.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_485735.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_491627.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_492243.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_493142.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_498863.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_502566.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_504290.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_511221.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_513505.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_517521.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_519243.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_525522.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_526187.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_533899.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_534620.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_535431.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_537431.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_540422.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_540710.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_546733.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_555630.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_21,11
+aug_3_556124.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_556351.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_556500.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_556765.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_560475.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_561119.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_564339.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_565315.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_569015.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_21,11
+aug_3_569600.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_570030.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_573443.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_574497.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_576798.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_579224.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_580408.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_582097.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_583296.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_584261.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_584501.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_587587.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_592355.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_597014.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_598537.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_613930.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_614330.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_615751.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_615938.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_616134.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_618111.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_618270.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_632076.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_636414.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_638386.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_640941.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_641780.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_642602.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_644816.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_647398.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_21,11
+aug_3_650508.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_650867.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_651104.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_23,1
+aug_3_651993.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_657028.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_659983.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_663085.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_663277.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_663371.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_667362.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_673605.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_677989.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_679086.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_683472.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_686487.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_21,11
+aug_3_689793.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_690466.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_691296.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_693813.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_695701.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_21,11
+aug_3_695816.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_697233.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_697502.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_703228.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_704723.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_707250.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_708549.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_708803.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_711426.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_21,11
+aug_3_711898.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_713815.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_715729.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_715876.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_716026.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_716432.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_717821.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_719044.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_722329.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_724717.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_727007.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_728117.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_738308.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_741935.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_744258.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_746451.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_748045.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_749836.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_750161.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_750933.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_751630.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_759314.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_764840.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_766792.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_770597.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_771641.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_772024.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_773240.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_774596.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_779148.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_779966.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_780205.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_781606.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_793341.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_794783.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_796597.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_799654.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_807196.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_812806.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_816404.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_816755.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_818613.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_818880.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_820894.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_823371.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_824114.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_824474.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_825330.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_825701.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_831178.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_831202.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_834802.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_842558.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_848734.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_850943.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_853232.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_857322.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_858482.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_879961.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_886022.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_886615.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_3,13
+aug_3_888533.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_889550.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_891757.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_6,13
+aug_3_902936.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_903067.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_903142.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_906938.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_907298.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_907322.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_907349.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_908389.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_908529.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_8,13
+aug_3_914215.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_918778.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_919017.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_919832.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_920942.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_921237.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_928772.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_931454.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_933046.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_934267.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_935770.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_937759.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_938948.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_17,12
+aug_3_942879.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_945922.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_948039.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_953878.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_956699.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_957214.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_18,12
+aug_3_959685.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_966402.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_970362.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_19,12
+aug_3_971491.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_4,13
+aug_3_973207.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_974629.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_3_975021.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_20,12
+aug_3_975954.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_978332.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_9,13
+aug_3_979134.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_5,13
+aug_3_979820.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_10,13
+aug_3_980547.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_981522.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_2,23
+aug_3_984538.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_11,13
+aug_3_985995.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_986029.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_12,13
+aug_3_987424.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_988670.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_13,13
+aug_3_992283.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_993625.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_994290.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_0,25
+aug_3_995225.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_14,13
+aug_3_996312.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_15,13
+aug_3_998449.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_16,13
+aug_3_999163.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_1,25
+aug_3_999903.jpeg,Tinea Ringworm,Tinea,Tinea_Ringworm_7,13
+aug_4_100876.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_103327.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_109049.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_115364.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_118209.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_127538.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_127766.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_128263.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_130449.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_130588.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_132033.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_138914.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_140553.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_141323.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_141602.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_142821.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_151041.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_151429.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_160994.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_161087.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_171867.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_175804.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_176073.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_177256.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_179863.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_180196.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_183648.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_186703.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_186904.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_190471.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_194158.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_197508.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_198742.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_199084.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_200334.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_208938.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_212717.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_213392.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_213832.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_215505.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_217318.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_221071.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_224180.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_224222.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_229575.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_233302.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_238410.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_11,1
+aug_4_239533.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_241847.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_242366.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_246040.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_247129.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_250854.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_253079.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_261503.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_268325.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_271037.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_275354.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_279229.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_279703.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_279981.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_282332.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_283325.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_285404.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_288045.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_293462.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_298491.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_298812.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_307719.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_309671.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_317121.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_321614.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_322624.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_324693.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_327254.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_327421.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_328259.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_328337.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_333606.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_334231.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_336912.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_12,1
+aug_4_337059.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_343789.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_346139.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_347892.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_350577.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_356481.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_359626.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_362993.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_365158.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_10,2
+aug_4_366598.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_371059.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_379934.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_380548.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_380973.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_13,1
+aug_4_388806.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_393593.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_395534.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_395734.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_396217.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_396513.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_14,1
+aug_4_396596.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_402220.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_407682.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_408478.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_421424.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_430880.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_433954.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_441035.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_442991.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_449672.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_449863.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_452026.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_457249.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_458092.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_458892.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_459119.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_467243.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_470665.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_476649.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_10,2
+aug_4_478658.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_478864.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_480801.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_482677.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_483070.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_484307.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_486543.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_486846.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_487591.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_489996.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_493167.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_493294.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_495601.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_498097.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_500026.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_503538.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_507042.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_507881.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_511938.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_513447.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_515138.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_515302.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_515896.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_517943.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_518070.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_15,1
+aug_4_526269.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_529240.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_529652.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_532832.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_533283.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_535655.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_537844.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_538623.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_548486.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_551942.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_564151.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_565400.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_570477.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_571774.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_571992.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_573269.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_573648.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_574440.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_578202.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_580455.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_581394.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_583043.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_586185.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_587052.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_594173.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_596201.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_596583.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_603809.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_604089.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_604231.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_609590.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_611976.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_613699.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_614017.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_616788.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_617904.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_619123.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_620710.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_632908.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_633144.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_634171.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_651766.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_652439.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_653025.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_654188.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_654732.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_654844.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_655110.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_656651.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_657198.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_657769.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_658138.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_663338.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_667602.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_667640.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_671872.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_673716.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_674474.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_674721.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_675011.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_16,1
+aug_4_679545.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_679887.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_680406.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_681749.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_688549.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_693796.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_693970.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_698138.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_698957.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_703802.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_704164.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_706041.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_706376.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_707732.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_708363.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_710359.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_711234.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_720914.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_725677.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_729056.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_730587.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_734320.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_735209.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_736305.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_742925.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_748805.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_751003.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_753050.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_759723.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_763828.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_767381.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_769343.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_769615.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_772261.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_773707.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_780301.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_782913.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_789874.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_790580.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_791071.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_792868.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_797349.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_801662.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_801859.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_808734.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_810283.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_8,26
+aug_4_811793.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_813062.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_813773.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_814311.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_817701.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_824517.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_826784.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_828746.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_832131.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_833168.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_833814.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_836465.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_836617.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_838581.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_839334.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_840222.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_846937.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_848073.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_855940.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_859129.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_865026.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_873010.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_873780.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_879531.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_880420.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_890017.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_891108.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_893823.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_894773.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_17,1
+aug_4_899821.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_904319.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_908173.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_913061.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_914327.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_915995.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_922071.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_926571.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_933706.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_937033.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_938091.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_940848.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_941342.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_941701.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_942032.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_1,29
+aug_4_947744.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_18,1
+aug_4_950269.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_951154.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_19,1
+aug_4_951595.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_6,27
+aug_4_952625.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_3,29
+aug_4_952863.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_953098.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_960751.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_961231.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_968554.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_7,27
+aug_4_977145.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_2,29
+aug_4_983175.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_984412.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_9,19
+aug_4_985633.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57
+aug_4_987743.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_5,29
+aug_4_989953.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_4,29
+aug_4_993788.jpeg,Vitiligo,EXCLUDED (no SkinDisNet match),Vitiligo_0,57

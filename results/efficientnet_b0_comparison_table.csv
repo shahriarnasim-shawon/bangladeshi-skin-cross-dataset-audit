@@ -1,0 +1,5 @@
+comparison,A,B,macroF1_diff(A-B),seed_sd,95% CI (group bootstrap)
+GAP on SkinDiseaseBD test (in-domain minus cross-dataset),E3b_BD_in,E2_SDN_to_BD,+0.442,0.045,"[+0.318, +0.584]"
+GAP on SkinDisNet test (in-domain minus cross-dataset),E1b_SDN_in,E4_BD_to_SDN,+0.273,0.024,"[+0.225, +0.321]"
+ROBUST GAIN SDN->BD (robust minus standard),E5_SDN_to_BD_robust,E2_SDN_to_BD,+0.072,0.030,"[-0.001, +0.144]"
+ROBUST GAIN BD->SDN (robust minus standard),E6_BD_to_SDN_robust,E4_BD_to_SDN,+0.029,0.016,"[+0.001, +0.058]"

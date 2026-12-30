@@ -1,0 +1,95 @@
+ID,Class (SkinDiseaseBD label),Group size (images),Representative image file(s),Body site,Lesion clearly visible?,Label plausible?,Same photo as ID (if any),Notes
+CD01,Contact Dermatitis,86,"aug_0_104558.jpeg, aug_0_845589.jpeg, aug_0_698994.jpeg",Foot / toes,Yes,Yes,,"Large group (86 imgs, tiles a-c): ankle/foot by a sandal strap with white scaly patches; may hold 2-3 source photos."
+CD02,Contact Dermatitis,62,"aug_0_122507.jpeg, aug_0_747816.jpeg, aug_0_766079.jpeg",Hand / fingers,Unclear,Unsure,,"Large group (62 imgs, tiles a-c): two fingers held together; only a faint grey patch; may hold 2 source photos."
+CD03,Contact Dermatitis,31,aug_0_107576.jpeg,Hand / fingers,Yes,Yes,,Dark scaly skin on back of hand and fingers.
+CD04,Contact Dermatitis,31,aug_0_101063.jpeg,Hand / fingers,Yes,Yes,,"Dark scaly, thickened skin on back of hand."
+CD05,Contact Dermatitis,31,aug_0_124255.jpeg,Hand / fingers,Unclear,Unsure,,Dry grey skin on back of hand; no distinct lesion.
+CD06,Contact Dermatitis,31,aug_0_113772.jpeg,Hand / fingers,Unclear,Unsure,,Dry skin on back of hand; no distinct lesion.
+CD07,Contact Dermatitis,30,aug_0_147485.jpeg,Hand / fingers,Yes,Yes,,Red scaly plaques over the knuckles.
+EC01,Eczema,22,aug_1_175719.jpeg,Unclear / multiple,Unclear,Unsure,,Skin next to dark clothing; faint grey patch.
+EC02,Eczema,18,aug_1_181950.jpeg,Hand / fingers,Unclear,Unsure,,Back of hand; mild dryness only.
+EC03,Eczema,12,aug_1_155422.jpeg,Foot / toes,Yes,Unsure,,Dark patches on a foot in a sandal.
+EC04,Eczema,12,aug_1_114387.jpeg,Arm / forearm,Unclear,Unsure,,Single small pale spot on a hairy limb.
+EC05,Eczema,12,aug_1_141931.jpeg,Foot / toes,Yes,Unsure,,Ankle/foot; red eroded lesion next to a sandal strap.
+EC06,Eczema,12,aug_1_264916.jpeg,Unclear / multiple,No,Unsure,,"Dark hairy skin, possibly a fold; no lesion visible."
+EC07,Eczema,12,aug_1_155334.jpeg,Leg / thigh,Yes,Yes,,Scaly skin with red scratch marks on the lower leg.
+EC08,Eczema,12,aug_1_147468.jpeg,Foot / toes,Yes,Yes,,Dark thickened scaly patch on foot/ankle.
+EC09,Eczema,12,aug_1_147718.jpeg,Hand / fingers,Yes,Yes,,Scaly dark skin on back of hand.
+EC10,Eczema,11,aug_1_105325.jpeg,Unclear / multiple,Unclear,Unsure,,Smooth skin with faint scale next to orange cloth.
+EC11,Eczema,8,aug_1_322353.jpeg,Foot / toes,Yes,Unsure,,Red scaly skin under sandal straps; footwear contact (contact dermatitis) is possible.
+EC12,Eczema,6,aug_1_139798.jpeg,Hand / fingers,Yes,Yes,,Dry scaly patch at the thumb web.
+EC13,Eczema,6,aug_1_305634.jpeg,Arm / forearm,Yes,Yes,,Dry scaly skin on the forearm.
+EC14,Eczema,6,aug_1_567245.jpeg,Unclear / multiple,Unclear,Unsure,,A few small dark spots; site unclear.
+EC15,Eczema,6,aug_1_347650.jpeg,Leg / thigh,Yes,Yes,,Crusted scaly plaque on the lower leg.
+EC16,Eczema,6,aug_1_111525.jpeg,Hand / fingers,Unclear,Unsure,,Back of hand with a watch; mild change only.
+EC17,Eczema,6,aug_1_249506.jpeg,Arm / forearm,Yes,Yes,,Dark scaly lesion on the forearm.
+EC18,Eczema,6,aug_1_256296.jpeg,Arm / forearm,Unclear,Unsure,,Forearm with small scratch marks.
+EC19,Eczema,6,aug_1_115608.jpeg,Unclear / multiple,Yes,Yes,,Red scaly patches on a limb.
+EC20,Eczema,6,aug_1_175789.jpeg,Leg / thigh,Yes,Yes,,Crusted scaly plaque at the knee/lower thigh.
+EC21,Eczema,6,aug_1_297526.jpeg,Leg / thigh,Yes,Yes,,Grey scaly patches on the knee/lower leg.
+EC22,Eczema,6,aug_1_306899.jpeg,Unclear / multiple,No,Unsure,,Smooth skin; no lesion visible.
+EC23,Eczema,6,aug_1_167106.jpeg,Leg / thigh,Yes,Yes,,Scaly patch on the knee.
+EC24,Eczema,6,aug_1_168131.jpeg,Hand / fingers,Unclear,Unsure,,Back of fist; mild dryness only.
+EC25,Eczema,6,aug_1_282910.jpeg,Hand / fingers,Unclear,Unsure,,Back of hand; faint change only.
+EC26,Eczema,6,aug_1_129558.jpeg,Arm / forearm,Yes,Unsure,,A few isolated dark raised spots on the forearm; could be bites or other causes.
+EC27,Eczema,6,aug_1_194896.jpeg,Face / neck / scalp,Yes,Yes,EC50,"Excoriated, thickened skin at the nape of the neck with a white scar. Same photo as EC50."
+EC28,Eczema,6,aug_1_287871.jpeg,Arm / forearm,Yes,Yes,,"Dry scaly, scratched skin on the forearm."
+EC29,Eczema,6,aug_1_116791.jpeg,Leg / thigh,Yes,Unsure,EC45 (possible),Crusted plaque above a blue sock; looks more severe than typical eczema. May be the same patient/photo as EC45.
+EC30,Eczema,6,aug_1_259226.jpeg,Arm / forearm,No,Unsure,,Smooth skin with one small red spot.
+EC31,Eczema,6,aug_1_228359.jpeg,Arm / forearm,Yes,Unsure,,Many tiny pale bumps on the forearm; unclear what they are.
+EC32,Eczema,6,aug_1_120420.jpeg,Hand / fingers,Unclear,Unsure,,Back of hand/wrist; mild dryness.
+EC33,Eczema,6,aug_1_154583.jpeg,Arm / forearm,Yes,Unsure,,"A few dark spots on the forearm, one scaly; sparse."
+EC34,Eczema,6,aug_1_106995.jpeg,Arm / forearm,No,Unsure,,Smooth skin; one tiny red spot.
+EC35,Eczema,6,aug_1_464677.jpeg,Leg / thigh,Unclear,Unsure,,Hairy skin pressed by a hand; faint scaly patch; site unclear.
+EC36,Eczema,6,aug_1_100445.jpeg,Arm / forearm,Yes,Unsure,,Small pale bumps on the forearm.
+EC37,Eczema,6,aug_1_179717.jpeg,Leg / thigh,Yes,Yes,,Scaly patch on the knee.
+EC38,Eczema,6,aug_1_156540.jpeg,Trunk / back,Unclear,Unsure,,Shoulder/chest area with scattered small red marks.
+EC39,Eczema,6,aug_1_526687.jpeg,Leg / thigh,Yes,Yes,,Grey scaly patch on the lower leg/ankle.
+EC40,Eczema,6,aug_1_642804.jpeg,Hand / fingers,Unclear,Unsure,,Back of hand; no distinct lesion.
+EC41,Eczema,6,aug_1_308244.jpeg,Arm / forearm,Yes,Yes,,Scaly patches on the wrist/forearm.
+EC42,Eczema,6,aug_1_188427.jpeg,Foot / toes,Unclear,Unsure,,Ankle with a sandal strap; thickened dark skin.
+EC43,Eczema,6,aug_1_228005.jpeg,Arm / forearm,Unclear,Unsure,,Forearm with faint bumps.
+EC44,Eczema,6,aug_1_230856.jpeg,Hand / fingers,Yes,Yes,,Dry scaly skin at the thumb web.
+EC45,Eczema,6,aug_1_253838.jpeg,Leg / thigh,Yes,Unsure,EC29 (possible),Crusted round plaque above a blue sock. May be the same patient/photo as EC29.
+EC46,Eczema,6,aug_1_225905.jpeg,Hand / fingers,Yes,Unsure,,Dry skin at the thumb web; mild.
+EC47,Eczema,6,aug_1_168089.jpeg,Hand / fingers,Unclear,Unsure,,Hand with dark skin folds; no distinct lesion.
+EC48,Eczema,6,aug_1_169283.jpeg,Hand / fingers,Unclear,Unsure,,Back of hand/wrist; green marks at the bottom edge look like a photo artefact.
+EC49,Eczema,6,aug_1_301695.jpeg,Hand / fingers,Unclear,Unsure,,Hand with scaly back; mild.
+EC50,Eczema,5,aug_1_333190.jpeg,Face / neck / scalp,Yes,Yes,EC27,Same neck photo as EC27.
+EC51,Eczema,3,aug_1_611526.jpeg,Arm / forearm,No,Unsure,"EC52, EC53",Plain upper arm/thigh skin; no lesion visible. Same photo as EC52 and EC53.
+EC52,Eczema,1,aug_1_872148.jpeg,Arm / forearm,No,Unsure,"EC51, EC53",Same photo as EC51.
+EC53,Eczema,1,aug_1_916797.jpeg,Arm / forearm,No,Unsure,"EC51, EC52",Same photo as EC51.
+SC01,Scabies,31,aug_2_154309.jpeg,Hand / fingers,Unclear,Unsure,,Thumb web / back of hand; no obvious lesion.
+SC02,Scabies,31,aug_2_117217.jpeg,Hand / fingers,Unclear,Unsure,,Thumb web; no obvious lesion.
+SC03,Scabies,31,aug_2_155880.jpeg,Hand / fingers,Yes,Unsure,SC04,A few tiny scaly spots on back of hand; sparse. Looks like the same hand as SC04.
+SC04,Scabies,31,aug_2_142048.jpeg,Hand / fingers,Yes,Unsure,SC03,Same hand as SC03.
+SC05,Scabies,31,aug_2_100189.jpeg,Hand / fingers,Unclear,Unsure,,Finger webs; no obvious lesion.
+SC06,Scabies,31,aug_2_101631.jpeg,Arm / forearm,Yes,Yes,,Many small red papules and scratch marks on an arm.
+SC07,Scabies,30,aug_2_115060.jpeg,Hand / fingers,Unclear,Unsure,,Back of hand; few signs.
+SC08,Scabies,30,aug_2_132627.jpeg,Arm / forearm,Yes,Unsure,,Large peeling plaques at the wrist; looks more like eczema than scabies.
+SC09,Scabies,28,aug_2_126935.jpeg,Hand / fingers,Yes,Yes,,Red papules and scratch marks over fingers and hand.
+SC10,Scabies,27,aug_2_113752.jpeg,Hand / fingers,Yes,Unsure,,Both hands with dark scaly patches; could be eczema or crusted scabies.
+TI01,Tinea,25,aug_3_127725.jpeg,Face / neck / scalp,Unclear,Unsure,,Faint ring on the neck near the hairline.
+TI02,Tinea,25,aug_3_102785.jpeg,Foot / toes,Unclear,Unsure,,Sole and toes; dark spots between toes. FOOT: outside the SkinDisNet Tinea Corporis definition.
+TI03,Tinea,23,aug_3_120010.jpeg,Unclear / multiple,Yes,Yes,,Scaly ring on a joint (knee or elbow).
+TI04,Tinea,13,aug_3_224329.jpeg,Unclear / multiple,Yes,Yes,,Red scaly patch on a limb.
+TI05,Tinea,13,aug_3_131950.jpeg,Arm / forearm,Yes,Yes,,Red-rimmed ring on wrist/forearm.
+TI06,Tinea,13,aug_3_163232.jpeg,Leg / thigh,Yes,Yes,,Ring-like patch with dark dots on the lower leg.
+TI07,Tinea,13,aug_3_303262.jpeg,Hand / fingers,Yes,Yes,,Dotted ring at the thumb web on the back of the hand. HAND: outside the SkinDisNet Tinea Corporis definition.
+TI08,Tinea,13,aug_3_313421.jpeg,Unclear / multiple,Yes,Yes,,Close-up of a large scaly ring.
+TI09,Tinea,13,aug_3_192308.jpeg,Unclear / multiple,Yes,Yes,,Close-up of a large scaly ring.
+TI10,Tinea,13,aug_3_399190.jpeg,Unclear / multiple,Yes,Yes,,Round red lesion on a limb.
+TI11,Tinea,13,aug_3_184359.jpeg,Unclear / multiple,Yes,Yes,,Close-up of a scaly ring.
+TI12,Tinea,13,aug_3_479207.jpeg,Unclear / multiple,Yes,Yes,,Large round pink scaly patch on a limb.
+TI13,Tinea,13,aug_3_163204.jpeg,Arm / forearm,Yes,Yes,,Two ring lesions on the forearm/elbow.
+TI14,Tinea,13,aug_3_103595.jpeg,Unclear / multiple,Yes,Yes,,Ring with hair above and below; site unclear.
+TI15,Tinea,13,aug_3_107676.jpeg,Unclear / multiple,Yes,Unsure,"TI22, TI23, TI24","Small dotted round lesion on a limb; not ring-shaped. Same photo as TI22, TI23, TI24."
+TI16,Tinea,13,aug_3_130629.jpeg,Unclear / multiple,Yes,Yes,,Two ring lesions on a limb.
+TI17,Tinea,13,aug_3_150638.jpeg,Leg / thigh,Yes,Unsure,,Oval pale-red patch on the shin; no clear scaly border.
+TI18,Tinea,12,aug_3_126327.jpeg,Foot / toes,Unclear,Unsure,TI21,Sole/toes; no clear lesion. Same photo as TI21. FOOT: outside the SkinDisNet definition.
+TI19,Tinea,12,aug_3_138470.jpeg,Foot / toes,Yes,Unsure,,Dotted scaly lesion on the foot near the toes; not a classic ring. FOOT: outside the definition.
+TI20,Tinea,12,aug_3_225647.jpeg,Foot / toes,Unclear,Unsure,,Side of foot by a sandal strap; no clear lesion. FOOT: outside the definition.
+TI21,Tinea,12,aug_3_239135.jpeg,Foot / toes,Unclear,Unsure,TI18,Same photo as TI18.
+TI22,Tinea,11,aug_3_118478.jpeg,Unclear / multiple,Yes,Unsure,"TI15, TI23, TI24",Same photo as TI15.
+TI23,Tinea,1,aug_3_389080.jpeg,Unclear / multiple,Yes,Unsure,"TI15, TI22, TI24",Same photo as TI15.
+TI24,Tinea,1,aug_3_651104.jpeg,Unclear / multiple,Yes,Unsure,"TI15, TI22, TI23",Same photo as TI15.

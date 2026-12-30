@@ -1,0 +1,7 @@
+,SkinDisNet_%,SkinDisNet_%,SkinDisNet_%,SkinDisNet_%,SkinDisNet_%,SkinDisNet_%,SkinDisNet_%,SkinDiseaseBD_%,SkinDiseaseBD_%,SkinDiseaseBD_%,SkinDiseaseBD_%,SkinDiseaseBD_%,SkinDiseaseBD_%,SkinDiseaseBD_%
+site,Hand / fingers,Arm / forearm,Leg / thigh,Foot / toes,Trunk / back,Face / neck / scalp,Unclear / multiple,Hand / fingers,Arm / forearm,Leg / thigh,Foot / toes,Trunk / back,Face / neck / scalp,Unclear / multiple
+cls,,,,,,,,,,,,,,
+Contact Dermatitis,19.1,16.6,19.5,24.9,10.5,8.4,1.0,71.5,0.0,0.0,28.5,0.0,0.0,0.0
+Eczema,18.1,13.1,22.2,30.2,9.1,5.8,1.5,25.2,23.4,17.3,13.1,1.6,2.9,16.5
+Scabies,69.4,15.5,6.4,2.6,5.2,0.0,0.9,79.7,20.3,0.0,0.0,0.0,0.0,0.0
+Tinea,5.5,38.9,10.5,2.9,30.5,11.6,0.0,4.1,8.2,8.2,23.1,0.0,7.9,48.4
